@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에덴 액션랩</title>
+<meta name="claude:search" content="온라인 쇼핑몰, 디지털 마케팅, AI 콘텐츠 제작을 돕는 에덴 액션랩의 회사 홈페이지. 방문자는 서비스와 진행 과정, 자주 묻는 질문을 읽고 카카오톡 오픈채팅으로 상담합니다. 하늘색 바탕에 쇼핑몰 화면 그림이 있습니다. Business landing page, marketing agency site.">
+<meta name="description" content="온라인 쇼핑몰, 디지털 마케팅, AI 콘텐츠 제작. 기획부터 실행까지 함께하는 에덴 액션랩입니다.">
+<meta property="og:title" content="에덴 액션랩">
+<meta property="og:description" content="온라인 쇼핑몰, 디지털 마케팅, AI 콘텐츠 제작. 기획부터 실행까지 함께합니다.">
+<!-- 글을 고칠 때는 이 파일이 아니라 manage.html을 여세요 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+  /* 색깔을 바꾸고 싶으면 아래 값만 고치면 됩니다 */
+  :root {
+    color-scheme: light;
+    --ink: #10223a;
+    --soft: #46586e;
+    --sky: #6cc3ef;
+    --pale: #e3f4fd;
+    --blue: #0b63a5;
+    --kakao: #fee500;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: #fff; color: var(--ink);
+    font: 18px/1.7 "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    word-break: keep-all; overflow-wrap: break-word;
+  }
+  h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+  ul, ol { list-style: none; }
+  h1 { font-size: clamp(38px, 5vw, 60px); line-height: 1.22; letter-spacing: -.035em; white-space: pre-line; }
+  h2 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.3; letter-spacing: -.03em; }
+  h3 { font-size: 22px; line-height: 1.4; }
+  a { color: var(--blue); text-underline-offset: 5px; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .wrap { width: min(1180px, 100% - 44px); margin: 0 auto; }
+  section { padding: 96px 0; }
+
+  .notice { background: var(--ink); color: #fff; text-align: center; padding: 10px 20px; font-size: 16px; }
+  .notice:empty { display: none; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 58px; padding: 12px 26px; border-radius: 10px;
+    font-size: 19px; font-weight: 700; line-height: 1.3; text-decoration: none; color: var(--ink);
+  }
+  .btn svg { width: 24px; height: 24px; flex: none; }
+  .kakao { background: var(--kakao); }
+  .kakao:hover { background: #fff06a; }
+  .line { background: #fff; }
+  .line:hover { background: var(--pale); }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+
+  .hero { background: var(--sky); overflow: hidden; }
+  nav { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 28px; padding: 20px 0; }
+  nav b { margin-right: auto; font-size: 22px; }
+  nav a { color: var(--ink); text-decoration: none; padding: 8px 0; }
+  nav a:hover { text-decoration: underline; }
+  .top { display: grid; grid-template-columns: 1fr 1.12fr; gap: 40px; align-items: center; padding: 36px 0 0; }
+  .top .words { padding-bottom: 64px; }
+  .top p { margin-top: 22px; font-size: 20px; max-width: 26em; }
+  .pic { display: block; width: 100%; align-self: end; overflow: visible; }
+
+  .services ul.rows { margin-top: 44px; }
+  .rows > li { display: grid; grid-template-columns: 1fr 1.5fr; gap: 16px 64px; padding: 36px 0; border-top: 2px solid var(--ink); }
+  .rows h3 { font-size: 28px; }
+  .rows p { font-size: 20px; }
+  .rows ul { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 28px; color: var(--soft); }
+  .rows ul li { padding-left: 24px; position: relative; }
+  .rows ul li::before { content: ""; position: absolute; left: 2px; top: .52em; width: 11px; height: 6px; border: solid var(--blue); border-width: 0 0 3px 3px; transform: rotate(-45deg); }
+
+  .ai { background: var(--ink); color: #fff; }
+  .ai .two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 64px; margin-top: 40px; }
+  .ai h3 { color: var(--sky); margin-bottom: 12px; }
+  .ai li { font-size: 20px; padding: 14px 0; border-top: 1px solid #ffffff38; }
+
+  .steps ol { margin-top: 44px; display: grid; grid-template-columns: repeat(5, 1fr); counter-reset: s; }
+  .steps li { counter-increment: s; padding-right: 20px; color: var(--soft); font-size: 17px; }
+  .steps li::before {
+    content: counter(s); display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 16px;
+    border-radius: 50%; background: var(--sky); color: var(--ink); font-weight: 700; font-size: 20px; position: relative; z-index: 1;
+  }
+  .steps li { position: relative; }
+  .steps li:not(:last-child)::after { content: ""; position: absolute; left: 44px; right: 0; top: 21px; height: 2px; background: var(--sky); }
+  .steps h3 { color: var(--ink); }
+
+  .ready { background: var(--sky); }
+  .ready .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 64px; align-items: center; }
+  .ready li { font-size: 21px; font-weight: 600; padding: 16px 0; border-bottom: 2px solid #10223a40; }
+
+  .more .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 64px; }
+  .posts { margin-top: 24px; }
+  .posts li { border-top: 1px solid #c5d3df; }
+  .posts a { display: block; padding: 18px 0; color: var(--ink); text-decoration: none; }
+  .posts a:hover { color: var(--blue); text-decoration: underline; }
+  .faq { margin-top: 24px; }
+  details { border-top: 1px solid #c5d3df; }
+  summary { cursor: pointer; padding: 18px 0; font-weight: 600; }
+  details p { padding: 0 0 20px; color: var(--soft); }
+
+  footer { background: var(--pale); padding: 48px 0; font-size: 16px; }
+  footer b { font-size: 20px; }
+  footer dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 20px; margin-top: 14px; }
+  footer dt { color: var(--soft); }
+
+  .bar { display: none; }
+  @media (max-width: 800px) {
+    section { padding: 64px 0; }
+    nav { gap: 0 20px; } nav b { width: 100%; }
+    .top { grid-template-columns: 1fr; gap: 20px; padding-top: 20px; }
+    .top .words { padding-bottom: 0; }
+    .btns .btn { width: 100%; }
+    .rows > li, .ai .two, .ready .wrap, .more .wrap { grid-template-columns: 1fr; }
+    .steps ol { grid-template-columns: 1fr; gap: 0; }
+    .steps li { padding: 0 0 28px 64px; min-height: 84px; }
+    .steps li::before { position: absolute; left: 0; top: 0; }
+    .steps li:not(:last-child)::after { left: 21px; right: auto; top: 44px; bottom: 0; width: 2px; height: auto; }
+    .bar { display: block; position: sticky; bottom: 0; padding: 10px 16px; background: #fff; border-top: 1px solid #c5d3df; }
+    .bar .btn { width: 100%; }
+  }
+  @media (max-width: 420px) { .rows ul { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="talk" viewBox="0 0 26 26"><path fill="currentColor" d="M13 3C6.600 3 1.500 7 1.500 12c0 3.200 2.100 6 5.300 7.600L5.700 24l5-3.200c.8.1 1.500.2 2.300.2 6.400 0 11.500-4 11.500-9S19.400 3 13 3Z"/></symbol>
+</svg>
+
+<div class="notice" data-t="notice"></div>
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <b data-t="brand">에덴 액션랩</b>
+      <a href="#services">서비스</a>
+      <a href="#ai">AI 활용</a>
+      <a href="#steps">진행 과정</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <div class="top">
+      <div class="words">
+        <h1 data-t="slogan">에덴 액션랩</h1>
+        <p data-t="intro">카카오톡 오픈채팅으로 문의해 주세요.</p>
+        <div class="btns">
+          <a class="btn kakao" data-h="kakao" href="https://open.kakao.com/o/sjJmnS0i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>오픈채팅으로 상담하기</a>
+          <a class="btn line" href="#services">서비스 보기</a>
+        </div>
+      </div>
+      <svg class="pic" viewBox="0 0 640 520" role="img" aria-label="노트북에 열린 온라인 쇼핑몰 상품 화면과, 블로그 글이 보이는 휴대폰 그림">
+        <defs>
+          <linearGradient id="amb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b86c9"/><stop offset="1" stop-color="#0b4f86"/></linearGradient>
+          <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f8fb"/><stop offset="1" stop-color="#b9c9d6"/></linearGradient>
+        </defs>
+        <circle cx="350" cy="270" r="250" fill="#8ed3f5"/>
+        <path fill="#4aa9da" d="M-2000 484 H2640 V540 H-2000Z"/>
+        <!-- 노트북 -->
+        <rect x="70" y="76" width="480" height="326" rx="18" fill="#10223a"/>
+        <rect x="84" y="90" width="452" height="298" rx="6" fill="#fff"/>
+        <path fill="url(#base)" d="M24 402 H596 L574 430 C570 436 564 438 556 438 H64 C56 438 50 436 46 430Z"/>
+        <path fill="#9fb3c3" d="M262 402 H358 C358 410 352 414 344 414 H276 C268 414 262 410 262 402Z"/>
+        <!-- 쇼핑몰 화면 -->
+        <path fill="#e3f4fd" d="M84 96 A6 6 0 0 1 90 90 H530 A6 6 0 0 1 536 96 V126 H84Z"/>
+        <circle cx="102" cy="108" r="5" fill="#0b63a5"/><circle cx="118" cy="108" r="5" fill="#6cc3ef"/>
+        <rect x="150" y="99" width="250" height="18" rx="9" fill="#fff"/>
+        <rect x="104" y="146" width="194" height="222" rx="8" fill="#ffe9d8"/>
+        <path fill="#f6c9a8" d="M104 318 H298 V360 A8 8 0 0 1 290 368 H112 A8 8 0 0 1 104 360Z"/>
+        <path fill="#d99b75" opacity=".6" d="M172 338 H262 L286 350 H190Z"/>
+        <rect x="181" y="176" width="40" height="32" rx="5" fill="#10223a"/>
+        <path fill="url(#amb)" d="M186 206 H216 V216 C238 222 244 234 244 250 V328 A12 12 0 0 1 232 340 H170 A12 12 0 0 1 158 328 V250 C158 234 164 222 186 216Z"/>
+        <rect x="158" y="258" width="86" height="50" fill="#fff"/>
+        <path fill="none" stroke="#10223a" stroke-width="5" stroke-linecap="round" d="M174 276 H228 M184 291 H218"/>
+        <path fill="#fff" opacity=".35" d="M168 246 C168 236 174 230 182 228 V254 H168Z"/>
+        <g font-family="IBM Plex Sans KR, Malgun Gothic, sans-serif" fill="#10223a">
+          <text x="322" y="174" font-size="21" font-weight="700">우리 가게 대표 상품</text>
+          <text x="322" y="202" font-size="15" fill="#46586e">상품의 장점을 한눈에</text>
+          <path stroke="#d5e1ea" stroke-width="2" d="M322 220 H514"/>
+          <path fill="none" stroke="#b3c5d3" stroke-width="7" stroke-linecap="round" d="M325 242 H506 M325 262 H486 M325 282 H498"/>
+          <rect x="322" y="314" width="126" height="42" rx="7" fill="#0b63a5"/>
+          <text x="385" y="341" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">구매하기</text>
+        </g>
+        <!-- 휴대폰 속 블로그 -->
+        <rect x="462" y="206" width="158" height="292" rx="24" fill="#10223a"/>
+        <rect x="471" y="216" width="140" height="272" rx="16" fill="#fff"/>
+        <path fill="#fee500" d="M471 268 H611 V352 H471Z"/>
+        <rect x="531" y="280" width="20" height="13" rx="3" fill="#10223a"/><path fill="url(#amb)" d="M533 293 H549 C560 296 563 302 563 309 V336 A6 6 0 0 1 557 342 H525 A6 6 0 0 1 519 336 V309 C519 302 522 296 533 293Z"/><rect x="519" y="312" width="44" height="18" fill="#fff"/>
+        <g font-family="IBM Plex Sans KR, Malgun Gothic, sans-serif" fill="#10223a">
+          <text x="484" y="252" font-size="16" font-weight="700">블로그 새 글</text>
+          <text x="484" y="380" font-size="14" font-weight="700">상품 이야기</text>
+          <path fill="none" stroke="#b3c5d3" stroke-width="6" stroke-linecap="round" d="M487 398 H594 M487 414 H580"/>
+          <rect x="483" y="436" width="116" height="34" rx="7" fill="#e3f4fd"/>
+          <text x="541" y="458" font-size="14" font-weight="700" text-anchor="middle">문의하기</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="services" class="services">
+    <div class="wrap">
+      <h2>사업에 필요한 일을 하나로 이어 드립니다</h2>
+      <ul class="rows" id="serviceList"></ul>
+    </div>
+  </section>
+
+  <section id="ai" class="ai">
+    <div class="wrap">
+      <h2 data-t="aiTitle"></h2>
+      <div class="two">
+        <div><h3>AI가 돕는 일</h3><ul id="aiHelps"></ul></div>
+        <div><h3>사람이 하는 일</h3><ul id="humanDoes"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="steps">
+    <div class="wrap">
+      <h2>이렇게 진행합니다</h2>
+      <ol id="stepList"></ol>
+    </div>
+  </section>
+
+  <section class="ready">
+    <div class="wrap">
+      <div>
+        <h2>상담 전에 세 가지만<br>떠올려 보세요</h2>
+        <div class="btns"><a class="btn kakao" data-h="kakao" href="https://open.kakao.com/o/sjJmnS0i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>오픈채팅으로 상담하기</a></div>
+      </div>
+      <ul>
+        <li>지금 하시는 일과 주력 상품</li>
+        <li>현재 운영 중인 채널</li>
+        <li>가장 먼저 해결하고 싶은 점</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="more">
+    <div class="wrap">
+      <div>
+        <h2>자주 묻는 질문</h2>
+        <div class="faq" id="faqList"></div>
+      </div>
+      <div>
+        <h2>블로그에서 더 보기</h2>
+        <ul class="posts" id="postList"></ul>
+        <p><a data-h="blog" href="https://blog.naver.com/edenaction7" target="_blank" rel="noopener">네이버 블로그 전체 보기</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b data-t="brand">에덴 액션랩</b>
+    <dl id="info"></dl>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn kakao" data-h="kakao" href="https://open.kakao.com/o/sjJmnS0i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>카카오톡으로 상담하기</a></div>
+
+<script src="content.js"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+  const lines = v => String(v ?? '').split('\n').map(x => x.trim()).filter(Boolean).map(x => `<li>${esc(x)}</li>`).join('');
+  const safe = u => /^https?:\/\//i.test(u || '') ? u : '';
+
+  const render = s => {
+    document.querySelectorAll('[data-t]').forEach(e => e.textContent = s[e.dataset.t] ?? '');
+    document.querySelectorAll('[data-h]').forEach(e => { const u = safe(s[e.dataset.h]); if (u) e.href = u; });
+    $('serviceList').innerHTML = (s.services || []).map(x => `<li><h3>${esc(x.title)}</h3><div><p>${esc(x.desc)}</p><ul>${lines(x.items)}</ul></div></li>`).join('');
+    $('aiHelps').innerHTML = lines(s.aiHelps);
+    $('humanDoes').innerHTML = lines(s.humanDoes);
+    $('stepList').innerHTML = (s.steps || []).map(x => `<li><h3>${esc(x.title)}</h3>${esc(x.desc)}</li>`).join('');
+    $('faqList').innerHTML = (s.faq || []).map(x => `<details><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join('');
+    $('postList').innerHTML = (s.posts || []).filter(x => safe(x.url)).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('');
+    $('info').innerHTML = [['상호', s.company], ['대표', s.owner], ['사업자등록번호', s.bizNumber], ['주소', s.address], ['방문 안내', s.visit]]
+      .filter(x => x[1]).map(x => `<dt>${x[0]}</dt><dd>${esc(x[1])}</dd>`).join('');
+  };
+  if (window.SITE) render(window.SITE);
+
+  // 내 컴퓨터의 관리 화면(manage.html)에서만 쓰는 미리보기
+  if (location.protocol === 'file:' && window.parent !== window) {
+    addEventListener('message', e => { if (e.source === window.parent && e.data?.site) render(e.data.site); });
+    window.parent.postMessage('preview-ready', '*');
+  }
+}
+</script>
+</body>
+</html>
